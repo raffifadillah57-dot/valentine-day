@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Hello, HTML!</h1>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Sayaanggkuu 🤍</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  font-family:'Fredoka', sans-serif;
+  background:linear-gradient(180deg,#ffafcc,#ffc8dd);
+  overflow:hidden;
+  text-align:center;
+  color:white;
+}
+
+/* Falling hearts */
+.hearts{
+  position:fixed;
+  width:100%;
+  height:100%;
+  top:0;
+  left:0;
+  pointer-events:none;
+}
+
+.heart{
+  position:absolute;
+  animation:fall linear infinite;
+}
+
+@keyframes fall{
+  0%{transform:translateY(-10vh);}
+  100%{transform:translateY(110vh);}
+}
+
+/* Pages */
+.page{
+  display:none;
+  height:100vh;
+  padding:40px 20px;
+}
+
+.active{display:block;}
+
+.cat{
+  font-size:70px;
+  animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+  0%,100%{transform:translateY(0);}
+  50%{transform:translateY(-12px);}
+}
+
+/* Buttons */
+.btn{
+  padding:12px 25px;
+  border-radius:30px;
+  border:none;
+  font-weight:600;
+  cursor:pointer;
+  margin:10px;
+  font-size:16px;
+}
+
+.yes{
+  background:white;
+  color:#ff4d6d;
+}
+
+.no{
+  background:#ff4d6d;
+  color:white;
+  position:absolute;
+}
+
+/* Envelope */
+.envelope{
+  width:220px;
+  height:140px;
+  background:white;
+  margin:30px auto;
+  position:relative;
+  border-radius:10px;
+  cursor:pointer;
+  perspective:1000px;
+}
+
+.flap{
+  position:absolute;
+  width:100%;
+  height:100%;
+  background:#ff4d6d;
+  clip-path:polygon(0 0,100% 0,50% 60%);
+  transform-origin:top;
+  transition:1s;
+}
+
+.open .flap{
+  transform:rotateX(180deg);
+}
+
+.letter{
+  display:none;
+  background:white;
+  color:#ff4d6d;
+  padding:15px;
+  border-radius:15px;
+  max-width:300px;
+  margin:20px auto;
+}
+
+.show{display:block;}
+
+.photo{
+  width:220px;
+  height:220px;
+  border-radius:20px;
+  margin:20px auto;
+  background-size:cover;
+  background-position:center;
+  border:6px solid white;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hearts"></div>
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+  <h1>Happy Valentine Sayaanggkuu 🤍</h1>
+  <div class="cat">🐱💗</div>
+  <h2>Will you be my Valentine?</h2>
+  <button class="btn yes" onclick="yesClick()">YES 💕</button>
+  <button class="btn no" id="noBtn">NO 😾</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+  <h2>Click the Envelope 💌</h2>
+  <div class="envelope" onclick="openEnvelope()" id="env">
+    <div class="flap"></div>
+  </div>
+  <div class="letter" id="letter">
+“Happy Valentine Day, sayangkuuu 🤍
+Walaupun kita lagi LDR dan enggaa bisa ketemu secaraa langsungg, rasanya pengen banget ayangg ada di sini. Pengen peyukkk ayangg yangg lama banget, ndamauu lepas sama sekali. Kadang akuu terlalu clingy, terlalu sering ngerengekk kangenn dan pengen ditemenin teruss… tapi ituu karena akuu senyaman itu sama ayangg. Kamu rumahkuu, dan aku selalu pengen pulang ke kamu.
+Di momenn Valentine ini, akuu jugaa mauu mintaa maaf untuk satu tahun ini. Maaf kalo akuu belum bisa jadi pacar terbaik buat ayangg. Maaf kalo kadang aku masihh egoiss, terlalu banyak maunyaaa, atau kurang ngertiin keadaan ayangg. Aku masihh banyak kurangnya, tapi satu hal yangg enggaa pernah kurang adalah rasa sayangku ke ayangg.
+Thanks for a lot, udaaa mauu bertahan sejauh ini, udaa sabar sama sikapku, dan tetep milih akuu walaupun enggaa selalu mudah. Akuu janji akuu bakal terus usaha jadi lebih baik, belajar lebih dewasa, belajar lebih ngerti ayangg, dan jadi pasangan yang ayangg banggainn.
+Jarak ini cuma sementara, tapi aku maunya ayangg selamanya.
+Happy Valentine, my babyy🤍 Jangan pergi yaa, tetap di sini sama akuu.” 💞
+  </div>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page" id="page3">
+  <h2>Our Memory 💖</h2>
+  <div class="photo" style=.slider{
+  position:relative;
+  width:260px;
+  height:360px;
+  margin:20px auto;
+  border-radius:25px;
+  overflow:hidden;
+  box-shadow:0 15px 35px rgba(255,77,109,0.4);
+  background:white;
+}
+
+.slide{
+  position:absolute;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  opacity:0;
+  transition:opacity 1s ease;
+}
+
+.slide.active{
+  opacity:1;
+}
+
+#caption{
+  font-size:16px;
+  margin-top:15px;
+  animation:bounce 2s infinite;
+}
+  <h2>Our Cute Memories 🐱💗</h2>
+
+  <div class="slider">
+    <img src="foto1.jpg" class="slide active">
+    <img src="foto2.jpg" class="slide">
+    <img src="foto3.jpg" class="slide">
+    <img src="foto4.jpg" class="slide">
+  </div>
+
+  <p id="caption">my favorite humans 🐾</p>
+</div>
+  <h3>I will always choose you.</h3>
+</div>
+
+<!-- MUSIC -->
+<audio id="bgMusic" autoplay loop>
+  <source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="clickSound">
+  <source src="https://assets.mixkit.co/sfx/preview/mixkit-soft-click-1118.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+let current=1;
+
+function nextPage(){
+  document.getElementById("page"+current).classList.remove("active");
+  current++;
+  document.getElementById("page"+current).classList.add("active");
+}
+
+function yesClick(){
+  document.getElementById("clickSound").play();
+  createConfetti();
+  setTimeout(()=>{nextPage();},1000);
+}
+
+function openEnvelope(){
+  document.getElementById("clickSound").play();
+  document.getElementById("env").classList.add("open");
+  document.getElementById("letter").classList.add("show");
+  setTimeout(()=>{nextPage();},2500);
+}
+
+/* NO button runs away */
+const noBtn=document.getElementById("noBtn");
+noBtn.addEventListener("mouseover",()=>{
+  noBtn.style.top=Math.random()*70+"%";
+  noBtn.style.left=Math.random()*70+"%";
+});
+
+/* Falling hearts */
+function createHearts(){
+  const container=document.querySelector(".hearts");
+  for(let i=0;i<30;i++){
+    let heart=document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML="🤍";
+    heart.style.left=Math.random()*100+"%";
+    heart.style.animationDuration=(Math.random()*3+3)+"s";
+    container.appendChild(heart);
+  }
+}
+createHearts();
+
+/* Confetti hearts */
+function createConfetti(){
+  for(let i=0;i<40;i++){
+    let conf=document.createElement("div");
+    conf.innerHTML="💖";
+    conf.style.position="fixed";
+    conf.style.left=Math.random()*100+"%";
+    conf.style.top="0";
+    conf.style.fontSize="20px";
+    conf.style.animation="fall 2s linear forwards";
+    document.body.appendChild(conf);
+  }
+}let slides = document.querySelectorAll(".slide");
+let captions = [
+  "our first cute moment 🤍",
+  "double duck face chaos 😾",
+  "cutest cat ever 🐱💖",
+  "date day vibes ✨"
+];
+
+let index = 0;
+
+setInterval(()=>{
+  slides[index].classList.remove("active");
+  index = (index + 1) % slides.length;
+  slides[index].classList.add("active");
+  document.getElementById("caption").innerText = captions[index];
+},3000);
+</script>
+
+</body>
+</html>
